@@ -1,9 +1,10 @@
 # Hi!
 
 ### I'm building things with AI:
- - A full-featured coding agent https://github.com/martydill/flexorama
+ - A web-based basketball game https://github.com/martydill/open-court
  - Reverse engineering Wizardry VI, and old DOS game https://github.com/martydill/Wizardry-6-reverse-engineering
  - A 4x-style naval trade and exploration game https://github.com/martydill/parchment-maps
+ - A full-featured coding agent https://github.com/martydill/flexorama
  - A user-friendly replacement for MacOS display settings https://github.com/martydill/mac-display-settings
  - A web UI for YoLink smart devices https://github.com/martydill/yolink-web-ui
  - An MCP server for YoLink smart devices https://github.com/martydill/yolink-mcp
